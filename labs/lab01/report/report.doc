@@ -1,0 +1,136 @@
+﻿
+      <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+      <head>
+        <meta charset='utf-8'>
+        <title>Converted from Markdown</title>
+        <!--[if gte mso 9]>
+        <xml>
+          <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotPromptForConvert/>
+            <w:DoNotShowInsertAsIcon/>
+          </w:WordDocument>
+        </xml>
+        <![endif]-->
+        <style>
+          @page {
+            size: A4;
+            margin: 2.54cm;
+          }
+          body { 
+            font-family: 'Times New Roman', serif; 
+            font-size: 12pt;
+            line-height: 1.5; 
+            margin: 0;
+            padding: 0;
+            color: #000;
+          }
+          h1 { font-size: 18pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h2 { font-size: 16pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h3 { font-size: 14pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          p { margin: 6pt 0; }
+          code { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 2pt;
+            border: 1pt solid #ddd;
+          }
+          pre { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 6pt;
+            border: 1pt solid #ddd;
+            margin: 6pt 0;
+            white-space: pre-wrap;
+          }
+          blockquote { 
+            border-left: 3pt solid #ccc;
+            margin: 6pt 0;
+            padding-left: 12pt;
+            font-style: italic;
+          }
+          table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 6pt 0;
+          }
+          th, td {
+            border: 1pt solid #000;
+            padding: 3pt 6pt;
+            text-align: left;
+          }
+          th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+          }
+          ul, ol {
+            margin: 6pt 0;
+            padding-left: 24pt;
+          }
+          li {
+            margin: 3pt 0;
+          }
+        </style>
+      </head>
+      <body>
+        <hr>
+<h2>Front matter</h2>
+<p>title: &quot;Лабораторная работа №1&quot;
+subtitle: &quot;Отчёт&quot;
+author: &quot;Акиуганов Руслан Дмитриевич&quot;</p>
+<h2>Generic otions</h2>
+<p>lang: ru-RU
+toc-title: &quot;Содержание&quot;</p>
+<h1>Цель работы</h1>
+<p>Целью данной работы является приобретение практических навыков установки операционной системы на виртуальную машину, настройки минимально необходимых для дальнейшей работы сервисов</p>
+<h1>Задание</h1>
+<p>Установка операционной системы<br>Установка драйверов для VirtualBox<br>Настройка раскладки клавиатуры<br>Установка имени пользователя и названия хоста<br>Подключение общей папки<br>Установка программного обеспечения для создания документации<br>Домашнее задание</p>
+<h1>Выполнение лабораторной работы</h1>
+<p>Для начала создадим виртуальную машину. Укажем имя ВМ и адрес к загрузочному носителю (рис. [-@fig:001])</p>
+<p><img src="image/1.png" alt="Указание имени ВМ и адреса к загрузочному носителю">{#fig:001 height=66%}</p>
+<p>Далее выделим память (рис. [-@fig:002])</p>
+<p><img src="image/2.png" alt="Выделение памяти">{#fig:002 height=66%}</p>
+<p>Запустим виртуальную машину и устанавливаем федору (рис. [-@fig:003])</p>
+<p><img src="image/3.png" alt="установка федоры">{#fig:003 height=66%}</p>
+<p>создаем акаунт (рис. [-@fig:004])</p>
+<p><img src="image/4.png" alt="создаем акаунт">{#fig:004 height=66%}</p>
+<p>и ставим пароль (рис. [-@fig:005])</p>
+<p><img src="image/5.png" alt="Вставим пароль">{#fig:005 height=66%}</p>
+<p>перезагружаем и проверяем пароль (рис. [-@fig:006])</p>
+<p><img src="image/6.png" alt="проверка пароля">{#fig:006 height=66%}</p>
+<p>выдаем себе права супер пользователя (рис. [-@fig:007])</p>
+<p><img src="image/7.png" alt="выдача рут прав">{#fig:007 height=66%}</p>
+<p>обнавляем днф (рис. [-@fig:008])</p>
+<p><img src="image/8.png" alt="обнавление днф">{#fig:008 height=66%}</p>
+<p>изменяем значения в конфигах (рис. [-@fig:009])</p>
+<p><img src="image/9.png" alt="измененеие селилинукс">{#fig:009 height=66%}</p>
+<p>создаем папку для клавиш и попытка exec_always(рис. [-@fig:010])</p>
+<p><img src="image/10.png" alt="создание папок и попытка exec_always">{#fig:010 height=66%}</p>
+<p>выдача прав и установка pandoc (рис. [-@fig:011])</p>
+<p><img src="image/11.png" alt="установка ппандок">{#fig:011 height=66%}</p>
+<p>анализируем системнные загрузки (рис. [-@fig:012])</p>
+<p><img src="image/12.png" alt="системнные загрузки">{#fig:012 height=66%}</p>
+<h1>Домашнее задание</h1>
+<p>теперь с помоштю консоли и настроек смотрим информацию о системе(рис. [-@fig:013])</p>
+<p><img src="image/13.png" alt="Домашнее задание (1)">{#fig:013 height=80%}</p>
+<p>используем консоль и смотрим даные о системе(рис. [-@fig:014])</p>
+<p><img src="image/14.png" alt="Домашнее задание (2)">{#fig:014 height=66%}</p>
+<h1>Выводы</h1>
+<p>Были получены навыки работы в системе Fedora, была проведена установка системы, установлены необходимые для последующей работы пакеты и произведена базовая настройка системы</p>
+<h1>Ответы на контрольные вопросы</h1>
+<ol>
+<li>Какую информацию содержит учётная запись пользователя?
+ -Логин пользователя, пароль пользователя, его ID, ID его группы, дополнительная информация (настоящее имя, почта), домашний каталог пользователя  </li>
+<li>Укажите команды терминала и приведите примеры:<br>для получения справки по команде<br> -Используется команда man. Например: man cd – узнать, что делает команда cd<br>для перемещения по файловой системе<br> -Используется команда cd. Например: cd ~ - переместиться в домашний каталог<br>для просмотра содержимого каталога<br> -Используется команда ls. Например: ls / - посмотреть содержимое корневого каталога<br>для определения объёма каталога   </li>
+<li>Что такое файловая система? Приведите примеры с краткой характеристикой.<br> -Файловая система – это система организации файлов в операционной системе. Например:<br>FAT – одна из старых файловых систем, представленных Microsoft, не поддерживала шифрование, права пользователей к файлам и не имела возможности журналирования<br>EXT4 – Более современная файловая система, которая активно используется в linux, поддерживает журналирование, шифрование и права пользователей к файлам  </li>
+<li>Как посмотреть, какие файловые системы подмонтированы в ОС?<br>Можно посмотреть с помощью утилиты df  </li>
+<li>Как удалить зависший процесс?<br>с помощью команды kill, либо по имени с помощью команды killall</li>
+</ol>
+<h1>Список литературы{.unnumbered}</h1>
+<p>::: {#refs}
+:::</p>
+
+      </body>
+      </html>
+    
